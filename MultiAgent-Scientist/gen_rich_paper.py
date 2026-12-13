@@ -6,7 +6,7 @@ import glob, os, json, re
 from openai import OpenAI
 
 client = OpenAI(
-    api_key=os.environ.get("DEEPSEEK_API_KEY", "sk-1298c835d2474a9aa3740a7829197ab9"),
+    api_key=os.environ["DEEPSEEK_API_KEY"],
     base_url="https://api.deepseek.com"
 )
 

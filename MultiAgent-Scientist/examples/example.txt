@@ -1,0 +1,5 @@
+Research topic: machine learning for materials microstructure modeling.
+
+Materials microstructures influence mechanical properties. Existing predictive models may require substantial labeled data and can generalize poorly across compositions or processing conditions. Consider a research plan that evaluates data-efficient approaches and uncertainty estimates using a publicly available materials dataset.
+
+This synthetic example demonstrates the input format. It is not a published paper or an experimental dataset.
